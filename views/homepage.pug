@@ -1,0 +1,19 @@
+doctype html
+html 
+    head 
+        title= `${title}`
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body    
+        a(href="/update-cobj") Add to this table
+        h1 My Plants
+        table
+            tr
+                th Name
+                th Species
+                th Light needs
+            each contact in data
+                tr
+                    td #{contact.properties.name}
+                    td #{contact.properties.species}
+                    td #{contact.properties.light_needs}
